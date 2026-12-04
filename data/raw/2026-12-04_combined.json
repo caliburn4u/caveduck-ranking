@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-04",
+  "segment": "combined",
+  "segment_label": "남여합산",
+  "time_kst": "22:14",
+  "source": "derived:male+female",
+  "dedupe_key": "normalized name",
+  "overlap_rule": "max",
+  "male_total": 57300,
+  "female_total": 135400,
+  "overlap": 2,
+  "count": 38,
+  "total_top20": 184900,
+  "list": [
+    {
+      "name": "사망확률 99% NPC입니다.",
+      "chats": 20200,
+      "in": [
+        "female"
+      ],
+      "female_rank": 1,
+      "female_chats": 20200,
+      "rank": 1,
+      "both": false
+    },
+    {
+      "name": "아스테라♡온라인",
+      "chats": 18900,
+      "in": [
+        "female"
+      ],
+      "female_rank": 2,
+      "female_chats": 18900,
+      "rank": 2,
+      "both": false
+    },
+    {
+      "name": "망해가는 북부의 변경백이 됐다",
+      "chats": 9700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 1,
+      "male_chats": 9700,
+      "rank": 3,
+      "both": false
+    },
+    {
+      "name": "하민제",
+      "chats": 9700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 3,
+      "female_chats": 9700,
+      "rank": 4,
+      "both": false
+    },
+    {
+      "name": "대용품 가이드",
+      "chats": 9600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 4,
+      "female_chats": 9600,
+      "rank": 5,
+      "both": false
+    },
+    {
+      "name": "라이언 블레이크",
+      "chats": 9400,
+      "in": [
+        "female"
+      ],
+      "female_rank": 5,
+      "female_chats": 9400,
+      "rank": 6,
+      "both": false
+    },
+    {
+      "name": "주은재",
+      "chats": 9200,
+      "in": [
+        "female"
+      ],
+      "female_rank": 6,
+      "female_chats": 9200,
+      "rank": 7,
+      "both": false
+    },
+    {
+      "name": "교회 누나가 섹파앱에 있다",
+      "chats": 6800,
+      "in": [
+        "male"
+      ],
+      "male_rank": 2,
+      "male_chats": 6800,
+      "rank": 8,
+      "both": false
+    },
+    {
+      "name": "BARE 베어 : 라이브",
+      "chats": 6600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 7,
+      "female_chats": 6600,
+      "rank": 9,
+      "both": false
+    },
+    {
+      "name": "하데스",
+      "chats": 6100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 8,
+      "female_chats": 6100,
+      "rank": 10,
+      "both": false
+    },
+    {
+      "name": "서준혁",
+      "chats": 5800,
+      "in": [
+        "female"
+      ],
+      "female_rank": 9,
+      "female_chats": 5800,
+      "rank": 11,
+      "both": false
+    },
+    {
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats": 5600,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 3,
+      "male_chats": 5600,
+      "female_rank": 10,
+      "female_chats": 5600,
+      "rank": 12,
+      "both": true
+    },
+    {
+      "name": "류태형",
+      "chats": 5200,
+      "in": [
+        "female"
+      ],
+      "female_rank": 11,
+      "female_chats": 5200,
+      "rank": 13,
+      "both": false
+    },
+    {
+      "name": "BF 어드벤처",
+      "chats": 4500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 4,
+      "male_chats": 4500,
+      "rank": 14,
+      "both": false
+    },
+    {
+      "name": "태의",
+      "chats": 4500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 12,
+      "female_chats": 4500,
+      "rank": 15,
+      "both": false
+    },
+    {
+      "name": "괴물의 성과 여섯 신부들",
+      "chats": 4200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 5,
+      "male_chats": 4200,
+      "rank": 16,
+      "both": false
+    },
+    {
+      "name": "하주연",
+      "chats": 4100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 13,
+      "female_chats": 4100,
+      "rank": 17,
+      "both": false
+    },
+    {
+      "name": "딘",
+      "chats": 3700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 14,
+      "female_chats": 3700,
+      "rank": 18,
+      "both": false
+    },
+    {
+      "name": "염수",
+      "chats": 3500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 15,
+      "female_chats": 3500,
+      "rank": 19,
+      "both": false
+    },
+    {
+      "name": "차유건",
+      "chats": 3000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 16,
+      "female_chats": 3000,
+      "rank": 20,
+      "both": false
+    },
+    {
+      "name": "피폐 역하렘 게임에 빙의해버렸다",
+      "chats": 2900,
+      "in": [
+        "female"
+      ],
+      "female_rank": 17,
+      "female_chats": 2900,
+      "rank": 21,
+      "both": false
+    },
+    {
+      "name": "모유를 안 마시면 죽는다",
+      "chats": 2700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 6,
+      "male_chats": 2700,
+      "rank": 22,
+      "both": false
+    },
+    {
+      "name": "봉명자들",
+      "chats": 2700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 18,
+      "female_chats": 2700,
+      "rank": 23,
+      "both": false
+    },
+    {
+      "name": "황제에게 적국 왕녀를 선물받았다",
+      "chats": 2500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 7,
+      "male_chats": 2500,
+      "rank": 24,
+      "both": false
+    },
+    {
+      "name": "염세현",
+      "chats": 2500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 19,
+      "female_chats": 2500,
+      "rank": 25,
+      "both": false
+    },
+    {
+      "name": "상식개변💥배틀퍽 이세계♀️",
+      "chats": 2400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 8,
+      "male_chats": 2400,
+      "rank": 26,
+      "both": false
+    },
+    {
+      "name": "주의 ♡ 반품 불가",
+      "chats": 2200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 9,
+      "male_chats": 2200,
+      "rank": 27,
+      "both": false
+    },
+    {
+      "name": "유선하",
+      "chats": 2200,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 10,
+      "male_chats": 2200,
+      "female_rank": 20,
+      "female_chats": 2200,
+      "rank": 28,
+      "both": true
+    },
+    {
+      "name": "사랑이라 믿었던 것은",
+      "chats": 1900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 11,
+      "male_chats": 1900,
+      "rank": 29,
+      "both": false
+    },
+    {
+      "name": "지은",
+      "chats": 1700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 12,
+      "male_chats": 1700,
+      "rank": 30,
+      "both": false
+    },
+    {
+      "name": "참교육? 한 번 해 보시든가",
+      "chats": 1700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 13,
+      "male_chats": 1700,
+      "rank": 31,
+      "both": false
+    },
+    {
+      "name": "저도 구멍은 있어요",
+      "chats": 1600,
+      "in": [
+        "male"
+      ],
+      "male_rank": 14,
+      "male_chats": 1600,
+      "rank": 32,
+      "both": false
+    },
+    {
+      "name": "은하",
+      "chats": 1500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 15,
+      "male_chats": 1500,
+      "rank": 33,
+      "both": false
+    },
+    {
+      "name": "정부 공인 강제 교배 매칭으로 남자친구 있는 여자와 박자",
+      "chats": 1300,
+      "in": [
+        "male"
+      ],
+      "male_rank": 16,
+      "male_chats": 1300,
+      "rank": 34,
+      "both": false
+    },
+    {
+      "name": "카오스 히로익 리: 파멸의 소원",
+      "chats": 1200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 17,
+      "male_chats": 1200,
+      "rank": 35,
+      "both": false
+    },
+    {
+      "name": "도태남들 사이에서 신입생 차치하기",
+      "chats": 1200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 18,
+      "male_chats": 1200,
+      "rank": 36,
+      "both": false
+    },
+    {
+      "name": "렉시",
+      "chats": 1200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 19,
+      "male_chats": 1200,
+      "rank": 37,
+      "both": false
+    },
+    {
+      "name": "수미",
+      "chats": 1200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 20,
+      "male_chats": 1200,
+      "rank": 38,
+      "both": false
+    }
+  ]
+}
