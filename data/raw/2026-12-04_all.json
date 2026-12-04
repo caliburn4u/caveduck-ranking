@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:14",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 150300,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "20.2k",
+      "chats": 20200
+    },
+    {
+      "rank": 2,
+      "name": "아스테라♡온라인",
+      "chats_raw": "18.9k",
+      "chats": 18900
+    },
+    {
+      "rank": 3,
+      "name": "하민제",
+      "chats_raw": "9.7k",
+      "chats": 9700
+    },
+    {
+      "rank": 4,
+      "name": "망해가는 북부의 변경백이 됐다",
+      "chats_raw": "9.7k",
+      "chats": 9700
+    },
+    {
+      "rank": 5,
+      "name": "대용품 가이드",
+      "chats_raw": "9.6k",
+      "chats": 9600
+    },
+    {
+      "rank": 6,
+      "name": "라이언 블레이크",
+      "chats_raw": "9.4k",
+      "chats": 9400
+    },
+    {
+      "rank": 7,
+      "name": "주은재",
+      "chats_raw": "9.2k",
+      "chats": 9200
+    },
+    {
+      "rank": 8,
+      "name": "교회 누나가 섹파앱에 있다",
+      "chats_raw": "6.8k",
+      "chats": 6800
+    },
+    {
+      "rank": 9,
+      "name": "BARE 베어 : 라이브",
+      "chats_raw": "6.6k",
+      "chats": 6600
+    },
+    {
+      "rank": 10,
+      "name": "하데스",
+      "chats_raw": "6.1k",
+      "chats": 6100
+    },
+    {
+      "rank": 11,
+      "name": "서준혁",
+      "chats_raw": "5.8k",
+      "chats": 5800
+    },
+    {
+      "rank": 12,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "5.6k",
+      "chats": 5600
+    },
+    {
+      "rank": 13,
+      "name": "류태형",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 14,
+      "name": "BF 어드벤처",
+      "chats_raw": "4.5k",
+      "chats": 4500
+    },
+    {
+      "rank": 15,
+      "name": "태의",
+      "chats_raw": "4.5k",
+      "chats": 4500
+    },
+    {
+      "rank": 16,
+      "name": "괴물의 성과 여섯 신부들",
+      "chats_raw": "4.2k",
+      "chats": 4200
+    },
+    {
+      "rank": 17,
+      "name": "하주연",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 18,
+      "name": "딘",
+      "chats_raw": "3.7k",
+      "chats": 3700
+    },
+    {
+      "rank": 19,
+      "name": "염수",
+      "chats_raw": "3.5k",
+      "chats": 3500
+    },
+    {
+      "rank": 20,
+      "name": "차유건",
+      "chats_raw": "3.0k",
+      "chats": 3000
+    }
+  ]
+}
