@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-05",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:13",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 125100,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "21.7k",
+      "chats": 21700
+    },
+    {
+      "rank": 2,
+      "name": "제 짝사랑은 걸레였습니다",
+      "chats_raw": "13.0k",
+      "chats": 13000
+    },
+    {
+      "rank": 3,
+      "name": "아스테라♡온라인",
+      "chats_raw": "10.3k",
+      "chats": 10300
+    },
+    {
+      "rank": 4,
+      "name": "망해가는 북부의 변경백이 됐다",
+      "chats_raw": "8.6k",
+      "chats": 8600
+    },
+    {
+      "rank": 5,
+      "name": "라이언 블레이크",
+      "chats_raw": "7.4k",
+      "chats": 7400
+    },
+    {
+      "rank": 6,
+      "name": "주은재",
+      "chats_raw": "7.1k",
+      "chats": 7100
+    },
+    {
+      "rank": 7,
+      "name": "하민제",
+      "chats_raw": "6.8k",
+      "chats": 6800
+    },
+    {
+      "rank": 8,
+      "name": "대용품 가이드",
+      "chats_raw": "6.0k",
+      "chats": 6000
+    },
+    {
+      "rank": 9,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 10,
+      "name": "BARE 베어 : 라이브",
+      "chats_raw": "4.3k",
+      "chats": 4300
+    },
+    {
+      "rank": 11,
+      "name": "류태형",
+      "chats_raw": "4.2k",
+      "chats": 4200
+    },
+    {
+      "rank": 12,
+      "name": "하주연",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 13,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "3.9k",
+      "chats": 3900
+    },
+    {
+      "rank": 14,
+      "name": "괴물의 성과 여섯 신부들",
+      "chats_raw": "3.7k",
+      "chats": 3700
+    },
+    {
+      "rank": 15,
+      "name": "하데스",
+      "chats_raw": "3.6k",
+      "chats": 3600
+    },
+    {
+      "rank": 16,
+      "name": "문 독",
+      "chats_raw": "3.5k",
+      "chats": 3500
+    },
+    {
+      "rank": 17,
+      "name": "교회 누나가 섹파앱에 있다",
+      "chats_raw": "3.3k",
+      "chats": 3300
+    },
+    {
+      "rank": 18,
+      "name": "염세현",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 19,
+      "name": "딘",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 20,
+      "name": "오빠(형)와 그 친구",
+      "chats_raw": "2.7k",
+      "chats": 2700
+    }
+  ]
+}
