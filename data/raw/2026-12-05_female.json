@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-05",
+  "segment": "female",
+  "segment_label": "여성향",
+  "time_kst": "22:13",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 106100,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "21.7k",
+      "chats": 21700
+    },
+    {
+      "rank": 2,
+      "name": "아스테라♡온라인",
+      "chats_raw": "10.3k",
+      "chats": 10300
+    },
+    {
+      "rank": 3,
+      "name": "라이언 블레이크",
+      "chats_raw": "7.4k",
+      "chats": 7400
+    },
+    {
+      "rank": 4,
+      "name": "주은재",
+      "chats_raw": "7.1k",
+      "chats": 7100
+    },
+    {
+      "rank": 5,
+      "name": "하민제",
+      "chats_raw": "6.8k",
+      "chats": 6800
+    },
+    {
+      "rank": 6,
+      "name": "대용품 가이드",
+      "chats_raw": "6.0k",
+      "chats": 6000
+    },
+    {
+      "rank": 7,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 8,
+      "name": "BARE 베어 : 라이브",
+      "chats_raw": "4.3k",
+      "chats": 4300
+    },
+    {
+      "rank": 9,
+      "name": "류태형",
+      "chats_raw": "4.2k",
+      "chats": 4200
+    },
+    {
+      "rank": 10,
+      "name": "하주연",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 11,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "3.9k",
+      "chats": 3900
+    },
+    {
+      "rank": 12,
+      "name": "하데스",
+      "chats_raw": "3.6k",
+      "chats": 3600
+    },
+    {
+      "rank": 13,
+      "name": "문 독",
+      "chats_raw": "3.5k",
+      "chats": 3500
+    },
+    {
+      "rank": 14,
+      "name": "염세현",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 15,
+      "name": "딘",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 16,
+      "name": "오빠(형)와 그 친구",
+      "chats_raw": "2.7k",
+      "chats": 2700
+    },
+    {
+      "rank": 17,
+      "name": "태의",
+      "chats_raw": "2.6k",
+      "chats": 2600
+    },
+    {
+      "rank": 18,
+      "name": "염수",
+      "chats_raw": "2.5k",
+      "chats": 2500
+    },
+    {
+      "rank": 19,
+      "name": "피폐 역하렘 게임에 빙의해버렸다",
+      "chats_raw": "2.4k",
+      "chats": 2400
+    },
+    {
+      "rank": 20,
+      "name": "NOX&LUX : 선택의 경계",
+      "chats_raw": "2.1k",
+      "chats": 2100
+    }
+  ]
+}
