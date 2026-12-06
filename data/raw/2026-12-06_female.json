@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-06",
+  "segment": "female",
+  "segment_label": "여성향",
+  "time_kst": "22:16",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 116300,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "22.5k",
+      "chats": 22500
+    },
+    {
+      "rank": 2,
+      "name": "아스테라♡온라인",
+      "chats_raw": "13.5k",
+      "chats": 13500
+    },
+    {
+      "rank": 3,
+      "name": "라이언 블레이크",
+      "chats_raw": "8.1k",
+      "chats": 8100
+    },
+    {
+      "rank": 4,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "7.0k",
+      "chats": 7000
+    },
+    {
+      "rank": 5,
+      "name": "이르반",
+      "chats_raw": "6.5k",
+      "chats": 6500
+    },
+    {
+      "rank": 6,
+      "name": "대용품 가이드",
+      "chats_raw": "6.1k",
+      "chats": 6100
+    },
+    {
+      "rank": 7,
+      "name": "주은재",
+      "chats_raw": "5.4k",
+      "chats": 5400
+    },
+    {
+      "rank": 8,
+      "name": "진태헌",
+      "chats_raw": "5.3k",
+      "chats": 5300
+    },
+    {
+      "rank": 9,
+      "name": "주태령",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 10,
+      "name": "왕따분장하고 공고생활 中",
+      "chats_raw": "4.9k",
+      "chats": 4900
+    },
+    {
+      "rank": 11,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 12,
+      "name": "문 독",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 13,
+      "name": "하데스",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    },
+    {
+      "rank": 14,
+      "name": "류태형",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    },
+    {
+      "rank": 15,
+      "name": "딘",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 16,
+      "name": "지뢰 찾기",
+      "chats_raw": "2.9k",
+      "chats": 2900
+    },
+    {
+      "rank": 17,
+      "name": "스펙터",
+      "chats_raw": "2.8k",
+      "chats": 2800
+    },
+    {
+      "rank": 18,
+      "name": "정하람",
+      "chats_raw": "2.7k",
+      "chats": 2700
+    },
+    {
+      "rank": 19,
+      "name": "BARE 베어 : 라이브",
+      "chats_raw": "2.6k",
+      "chats": 2600
+    },
+    {
+      "rank": 20,
+      "name": "한유리",
+      "chats_raw": "2.5k",
+      "chats": 2500
+    }
+  ]
+}
