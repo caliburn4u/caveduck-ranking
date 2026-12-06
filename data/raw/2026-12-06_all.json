@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-06",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:16",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 132400,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "22.5k",
+      "chats": 22500
+    },
+    {
+      "rank": 2,
+      "name": "아스테라♡온라인",
+      "chats_raw": "13.4k",
+      "chats": 13400
+    },
+    {
+      "rank": 3,
+      "name": "제 짝사랑은 걸레였습니다",
+      "chats_raw": "8.9k",
+      "chats": 8900
+    },
+    {
+      "rank": 4,
+      "name": "망해가는 북부의 변경백이 됐다",
+      "chats_raw": "8.4k",
+      "chats": 8400
+    },
+    {
+      "rank": 5,
+      "name": "라이언 블레이크",
+      "chats_raw": "8.0k",
+      "chats": 8000
+    },
+    {
+      "rank": 6,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "7.0k",
+      "chats": 7000
+    },
+    {
+      "rank": 7,
+      "name": "이르반",
+      "chats_raw": "6.2k",
+      "chats": 6200
+    },
+    {
+      "rank": 8,
+      "name": "대용품 가이드",
+      "chats_raw": "6.1k",
+      "chats": 6100
+    },
+    {
+      "rank": 9,
+      "name": "주은재",
+      "chats_raw": "5.5k",
+      "chats": 5500
+    },
+    {
+      "rank": 10,
+      "name": "진태헌",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 11,
+      "name": "주태령",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 12,
+      "name": "왕따분장하고 공고생활 中",
+      "chats_raw": "4.8k",
+      "chats": 4800
+    },
+    {
+      "rank": 13,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "4.8k",
+      "chats": 4800
+    },
+    {
+      "rank": 14,
+      "name": "글로리오사는 새벽을 맞이할 수 있을까",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 15,
+      "name": "문 독",
+      "chats_raw": "4.2k",
+      "chats": 4200
+    },
+    {
+      "rank": 16,
+      "name": "제대로 굴러가는 왕게임 - 동창 모임 편",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 17,
+      "name": "폭유❤레벨 드레인 퀘스트",
+      "chats_raw": "4.0k",
+      "chats": 4000
+    },
+    {
+      "rank": 18,
+      "name": "하데스",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    },
+    {
+      "rank": 19,
+      "name": "류태형",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 20,
+      "name": "딘",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    }
+  ]
+}
