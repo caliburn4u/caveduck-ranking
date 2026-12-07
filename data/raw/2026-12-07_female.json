@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-07",
+  "segment": "female",
+  "segment_label": "여성향",
+  "time_kst": "22:10",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 104200,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "19.9k",
+      "chats": 19900
+    },
+    {
+      "rank": 2,
+      "name": "이르반",
+      "chats_raw": "10.4k",
+      "chats": 10400
+    },
+    {
+      "rank": 3,
+      "name": "라이언 블레이크",
+      "chats_raw": "7.6k",
+      "chats": 7600
+    },
+    {
+      "rank": 4,
+      "name": "빈센트",
+      "chats_raw": "5.7k",
+      "chats": 5700
+    },
+    {
+      "rank": 5,
+      "name": "두 번째 성녀는 사랑받는다.",
+      "chats_raw": "5.6k",
+      "chats": 5600
+    },
+    {
+      "rank": 6,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 7,
+      "name": "진태헌",
+      "chats_raw": "5.0k",
+      "chats": 5000
+    },
+    {
+      "rank": 8,
+      "name": "주은재",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 9,
+      "name": "대용품 가이드",
+      "chats_raw": "4.2k",
+      "chats": 4200
+    },
+    {
+      "rank": 10,
+      "name": "왕따분장하고 공고생활 中",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 11,
+      "name": "류태형",
+      "chats_raw": "4.0k",
+      "chats": 4000
+    },
+    {
+      "rank": 12,
+      "name": "한유리",
+      "chats_raw": "3.9k",
+      "chats": 3900
+    },
+    {
+      "rank": 13,
+      "name": "주태령",
+      "chats_raw": "3.9k",
+      "chats": 3900
+    },
+    {
+      "rank": 14,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "3.5k",
+      "chats": 3500
+    },
+    {
+      "rank": 15,
+      "name": "서유정",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    },
+    {
+      "rank": 16,
+      "name": "문 독",
+      "chats_raw": "3.0k",
+      "chats": 3000
+    },
+    {
+      "rank": 17,
+      "name": "⚖️선택지가 너무해!",
+      "chats_raw": "3.0k",
+      "chats": 3000
+    },
+    {
+      "rank": 18,
+      "name": "딘",
+      "chats_raw": "2.7k",
+      "chats": 2700
+    },
+    {
+      "rank": 19,
+      "name": "무협은 몰라도 사랑은 하고 싶어",
+      "chats_raw": "2.4k",
+      "chats": 2400
+    },
+    {
+      "rank": 20,
+      "name": "죽은 줄 알았던 정혼자가 돌아왔다",
+      "chats_raw": "2.2k",
+      "chats": 2200
+    }
+  ]
+}
