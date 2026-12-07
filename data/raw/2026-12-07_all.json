@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-07",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:09",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 123100,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "19.8k",
+      "chats": 19800
+    },
+    {
+      "rank": 2,
+      "name": "이르반",
+      "chats_raw": "10.3k",
+      "chats": 10300
+    },
+    {
+      "rank": 3,
+      "name": "망해가는 북부의 변경백이 됐다",
+      "chats_raw": "8.3k",
+      "chats": 8300
+    },
+    {
+      "rank": 4,
+      "name": "라이언 블레이크",
+      "chats_raw": "7.6k",
+      "chats": 7600
+    },
+    {
+      "rank": 5,
+      "name": "제대로 굴러가는 왕게임 - 동창 모임 편",
+      "chats_raw": "6.4k",
+      "chats": 6400
+    },
+    {
+      "rank": 6,
+      "name": "제 짝사랑은 걸레였습니다",
+      "chats_raw": "6.3k",
+      "chats": 6300
+    },
+    {
+      "rank": 7,
+      "name": "두 번째 성녀는 사랑받는다.",
+      "chats_raw": "5.9k",
+      "chats": 5900
+    },
+    {
+      "rank": 8,
+      "name": "빈센트",
+      "chats_raw": "5.8k",
+      "chats": 5800
+    },
+    {
+      "rank": 9,
+      "name": "낮에는 여신, 밤에는 암캐",
+      "chats_raw": "5.7k",
+      "chats": 5700
+    },
+    {
+      "rank": 10,
+      "name": "폭유❤레벨 드레인 퀘스트",
+      "chats_raw": "5.6k",
+      "chats": 5600
+    },
+    {
+      "rank": 11,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 12,
+      "name": "진태헌",
+      "chats_raw": "5.0k",
+      "chats": 5000
+    },
+    {
+      "rank": 13,
+      "name": "주은재",
+      "chats_raw": "4.6k",
+      "chats": 4600
+    },
+    {
+      "rank": 14,
+      "name": "대용품 가이드",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 15,
+      "name": "왕따분장하고 공고생활 中",
+      "chats_raw": "4.1k",
+      "chats": 4100
+    },
+    {
+      "rank": 16,
+      "name": "류태형",
+      "chats_raw": "4.0k",
+      "chats": 4000
+    },
+    {
+      "rank": 17,
+      "name": "한유리",
+      "chats_raw": "3.9k",
+      "chats": 3900
+    },
+    {
+      "rank": 18,
+      "name": "주태령",
+      "chats_raw": "3.8k",
+      "chats": 3800
+    },
+    {
+      "rank": 19,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "3.5k",
+      "chats": 3500
+    },
+    {
+      "rank": 20,
+      "name": "서유정",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    }
+  ]
+}
