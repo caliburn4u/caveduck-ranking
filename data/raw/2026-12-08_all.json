@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-08",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:16",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 109900,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "두 번째 성녀는 사랑받는다.",
+      "chats_raw": "15.7k",
+      "chats": 15700
+    },
+    {
+      "rank": 2,
+      "name": "사망확률 99% NPC입니다.",
+      "chats_raw": "12.9k",
+      "chats": 12900
+    },
+    {
+      "rank": 3,
+      "name": "이르반",
+      "chats_raw": "7.7k",
+      "chats": 7700
+    },
+    {
+      "rank": 4,
+      "name": "지면 엿 먹어라! 배틀 콜로세움 [유타니 vs 판 레이란 편]",
+      "chats_raw": "7.7k",
+      "chats": 7700
+    },
+    {
+      "rank": 5,
+      "name": "[센티넬X하이틴] 케리건 윈저",
+      "chats_raw": "7.4k",
+      "chats": 7400
+    },
+    {
+      "rank": 6,
+      "name": "망해가는 북부의 변경백이 됐다",
+      "chats_raw": "6.4k",
+      "chats": 6400
+    },
+    {
+      "rank": 7,
+      "name": "제대로 굴러가는 왕게임 - 동창 모임 편",
+      "chats_raw": "5.3k",
+      "chats": 5300
+    },
+    {
+      "rank": 8,
+      "name": "빈센트",
+      "chats_raw": "5.0k",
+      "chats": 5000
+    },
+    {
+      "rank": 9,
+      "name": "제 짝사랑은 걸레였습니다",
+      "chats_raw": "4.8k",
+      "chats": 4800
+    },
+    {
+      "rank": 10,
+      "name": "소환수 아카데미 시뮬레이터",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 11,
+      "name": "내 것만 거대한 이세계 시뮬레이션",
+      "chats_raw": "3.8k",
+      "chats": 3800
+    },
+    {
+      "rank": 12,
+      "name": "폭유❤레벨 드레인 퀘스트",
+      "chats_raw": "3.7k",
+      "chats": 3700
+    },
+    {
+      "rank": 13,
+      "name": "왕따분장하고 공고생활 中",
+      "chats_raw": "3.6k",
+      "chats": 3600
+    },
+    {
+      "rank": 14,
+      "name": "진태헌",
+      "chats_raw": "3.6k",
+      "chats": 3600
+    },
+    {
+      "rank": 15,
+      "name": "낮에는 여신, 밤에는 암캐",
+      "chats_raw": "3.4k",
+      "chats": 3400
+    },
+    {
+      "rank": 16,
+      "name": "무협 시뮬레이터 - 천하무주(天下無主)",
+      "chats_raw": "3.0k",
+      "chats": 3000
+    },
+    {
+      "rank": 17,
+      "name": "김한울",
+      "chats_raw": "2.9k",
+      "chats": 2900
+    },
+    {
+      "rank": 18,
+      "name": "주은재",
+      "chats_raw": "2.9k",
+      "chats": 2900
+    },
+    {
+      "rank": 19,
+      "name": "류태형",
+      "chats_raw": "2.8k",
+      "chats": 2800
+    },
+    {
+      "rank": 20,
+      "name": "한유리",
+      "chats_raw": "2.6k",
+      "chats": 2600
+    }
+  ]
+}
