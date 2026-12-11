@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-11",
+  "segment": "combined",
+  "segment_label": "남여합산",
+  "time_kst": "22:12",
+  "source": "derived:male+female",
+  "dedupe_key": "normalized name",
+  "overlap_rule": "max",
+  "male_total": 48988,
+  "female_total": 74000,
+  "overlap": 3,
+  "count": 37,
+  "total_top20": 114688,
+  "list": [
+    {
+      "name": "두 번째 성녀는 사랑받는다.",
+      "chats": 11000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 1,
+      "female_chats": 11000,
+      "rank": 1,
+      "both": false
+    },
+    {
+      "name": "[센티넬X하이틴] 케리건 윈저",
+      "chats": 9900,
+      "in": [
+        "female"
+      ],
+      "female_rank": 2,
+      "female_chats": 9900,
+      "rank": 2,
+      "both": false
+    },
+    {
+      "name": "인플루언서 X먹기",
+      "chats": 9400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 1,
+      "male_chats": 9400,
+      "rank": 3,
+      "both": false
+    },
+    {
+      "name": "던전 보스로 취업했습니다♂",
+      "chats": 7800,
+      "in": [
+        "female"
+      ],
+      "female_rank": 3,
+      "female_chats": 7800,
+      "rank": 4,
+      "both": false
+    },
+    {
+      "name": "멘헤라도 사랑받고 싶었는데",
+      "chats": 6300,
+      "in": [
+        "male"
+      ],
+      "male_rank": 2,
+      "male_chats": 6300,
+      "rank": 5,
+      "both": false
+    },
+    {
+      "name": "배강혁",
+      "chats": 4700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 4,
+      "female_chats": 4700,
+      "rank": 6,
+      "both": false
+    },
+    {
+      "name": "무협은 몰라도 사랑은 하고 싶어",
+      "chats": 4400,
+      "in": [
+        "female"
+      ],
+      "female_rank": 5,
+      "female_chats": 4400,
+      "rank": 7,
+      "both": false
+    },
+    {
+      "name": "APEX (또라이 S급 센티넬팀)",
+      "chats": 4100,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 3,
+      "male_chats": 4100,
+      "female_rank": 6,
+      "female_chats": 4100,
+      "rank": 8,
+      "both": true
+    },
+    {
+      "name": "이안준",
+      "chats": 3700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 7,
+      "female_chats": 3700,
+      "rank": 9,
+      "both": false
+    },
+    {
+      "name": "윤태빈",
+      "chats": 3000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 8,
+      "female_chats": 3000,
+      "rank": 10,
+      "both": false
+    },
+    {
+      "name": "나도 화장실 들어가도 돼?",
+      "chats": 2900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 4,
+      "male_chats": 2900,
+      "rank": 11,
+      "both": false
+    },
+    {
+      "name": "모두가 잠든 밤에",
+      "chats": 2700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 9,
+      "female_chats": 2700,
+      "rank": 12,
+      "both": false
+    },
+    {
+      "name": "로젠트는 무엇을 위해 타오르는가",
+      "chats": 2600,
+      "in": [
+        "male"
+      ],
+      "male_rank": 5,
+      "male_chats": 2600,
+      "rank": 13,
+      "both": false
+    },
+    {
+      "name": "이르반",
+      "chats": 2600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 10,
+      "female_chats": 2600,
+      "rank": 14,
+      "both": false
+    },
+    {
+      "name": "빈센트",
+      "chats": 2600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 11,
+      "female_chats": 2600,
+      "rank": 15,
+      "both": false
+    },
+    {
+      "name": "메리디안 국제 아카데미",
+      "chats": 2400,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 6,
+      "male_chats": 2400,
+      "female_rank": 12,
+      "female_chats": 2400,
+      "rank": 16,
+      "both": true
+    },
+    {
+      "name": "변지훈",
+      "chats": 2200,
+      "in": [
+        "female"
+      ],
+      "female_rank": 13,
+      "female_chats": 2200,
+      "rank": 17,
+      "both": false
+    },
+    {
+      "name": "NTR 사주",
+      "chats": 2100,
+      "in": [
+        "male"
+      ],
+      "male_rank": 7,
+      "male_chats": 2100,
+      "rank": 18,
+      "both": false
+    },
+    {
+      "name": "이도아",
+      "chats": 2000,
+      "in": [
+        "male"
+      ],
+      "male_rank": 8,
+      "male_chats": 2000,
+      "rank": 19,
+      "both": false
+    },
+    {
+      "name": "성찬우",
+      "chats": 2000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 14,
+      "female_chats": 2000,
+      "rank": 20,
+      "both": false
+    },
+    {
+      "name": "카에데",
+      "chats": 2000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 15,
+      "female_chats": 2000,
+      "rank": 21,
+      "both": false
+    },
+    {
+      "name": "🍌딜리버리 바나나",
+      "chats": 2000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 16,
+      "female_chats": 2000,
+      "rank": 22,
+      "both": false
+    },
+    {
+      "name": "하숙집 용사 파티 타락시키기",
+      "chats": 1900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 9,
+      "male_chats": 1900,
+      "rank": 23,
+      "both": false
+    },
+    {
+      "name": "낮에는 여신, 밤에는 암캐",
+      "chats": 1800,
+      "in": [
+        "male"
+      ],
+      "male_rank": 10,
+      "male_chats": 1800,
+      "rank": 24,
+      "both": false
+    },
+    {
+      "name": "미나",
+      "chats": 1800,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 11,
+      "male_chats": 1800,
+      "female_rank": 18,
+      "female_chats": 1800,
+      "rank": 25,
+      "both": true
+    },
+    {
+      "name": "최애의 스승님",
+      "chats": 1800,
+      "in": [
+        "female"
+      ],
+      "female_rank": 17,
+      "female_chats": 1800,
+      "rank": 26,
+      "both": false
+    },
+    {
+      "name": "오빠(형)와 그 친구",
+      "chats": 1700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 19,
+      "female_chats": 1700,
+      "rank": 27,
+      "both": false
+    },
+    {
+      "name": "옆집의 신음소리가 계속 들려",
+      "chats": 1600,
+      "in": [
+        "male"
+      ],
+      "male_rank": 12,
+      "male_chats": 1600,
+      "rank": 28,
+      "both": false
+    },
+    {
+      "name": "김한울",
+      "chats": 1600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 20,
+      "female_chats": 1600,
+      "rank": 29,
+      "both": false
+    },
+    {
+      "name": "마왕과 계약한 성녀",
+      "chats": 1400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 13,
+      "male_chats": 1400,
+      "rank": 30,
+      "both": false
+    },
+    {
+      "name": "아영",
+      "chats": 1400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 14,
+      "male_chats": 1400,
+      "rank": 31,
+      "both": false
+    },
+    {
+      "name": "제대로 굴러가는 왕게임 - 동창 모임 편",
+      "chats": 1400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 15,
+      "male_chats": 1400,
+      "rank": 32,
+      "both": false
+    },
+    {
+      "name": "폭유❤레벨 드레인 퀘스트",
+      "chats": 1400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 16,
+      "male_chats": 1400,
+      "rank": 33,
+      "both": false
+    },
+    {
+      "name": "내 것만 거대한 이세계 시뮬레이션",
+      "chats": 1300,
+      "in": [
+        "male"
+      ],
+      "male_rank": 17,
+      "male_chats": 1300,
+      "rank": 34,
+      "both": false
+    },
+    {
+      "name": "익명 커뮤니티 시뮬레이터",
+      "chats": 1100,
+      "in": [
+        "male"
+      ],
+      "male_rank": 18,
+      "male_chats": 1100,
+      "rank": 35,
+      "both": false
+    },
+    {
+      "name": "출장산타 유리",
+      "chats": 1100,
+      "in": [
+        "male"
+      ],
+      "male_rank": 19,
+      "male_chats": 1100,
+      "rank": 36,
+      "both": false
+    },
+    {
+      "name": "무용과 여사친의 심야 통화에는 비밀이 있다",
+      "chats": 988,
+      "in": [
+        "male"
+      ],
+      "male_rank": 20,
+      "male_chats": 988,
+      "rank": 37,
+      "both": false
+    }
+  ]
+}
