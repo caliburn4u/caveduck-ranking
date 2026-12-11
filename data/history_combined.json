@@ -1018,5 +1018,20 @@
     "overlap": 4,
     "overlap_chats": 14800,
     "count": 36
+  },
+  {
+    "date": "2026-12-11",
+    "weekday": "금",
+    "time_kst": "22:12",
+    "time_source": "derived",
+    "source": "derived:male+female",
+    "total_top20": 114688,
+    "top1": 11000,
+    "top10": 3000,
+    "male_total": 48988,
+    "female_total": 74000,
+    "overlap": 3,
+    "overlap_chats": 8300,
+    "count": 37
   }
 ]
