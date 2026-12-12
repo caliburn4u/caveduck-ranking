@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-12",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:08",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 122100,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "영웅은 이미 귀환했다",
+      "chats_raw": "26.8k",
+      "chats": 26800
+    },
+    {
+      "rank": 2,
+      "name": "던전 보스로 취업했습니다♂",
+      "chats_raw": "9.7k",
+      "chats": 9700
+    },
+    {
+      "rank": 3,
+      "name": "두 번째 성녀는 사랑받는다.",
+      "chats_raw": "8.7k",
+      "chats": 8700
+    },
+    {
+      "rank": 4,
+      "name": "[센티넬X하이틴] 케리건 윈저",
+      "chats_raw": "8.2k",
+      "chats": 8200
+    },
+    {
+      "rank": 5,
+      "name": "인플루언서 X먹기",
+      "chats_raw": "6.4k",
+      "chats": 6400
+    },
+    {
+      "rank": 6,
+      "name": "무용과 여사친의 심야 통화에는 비밀이 있다",
+      "chats_raw": "5.9k",
+      "chats": 5900
+    },
+    {
+      "rank": 7,
+      "name": "말가지🍆",
+      "chats_raw": "5.5k",
+      "chats": 5500
+    },
+    {
+      "rank": 8,
+      "name": "배강혁",
+      "chats_raw": "5.2k",
+      "chats": 5200
+    },
+    {
+      "rank": 9,
+      "name": "무협은 몰라도 사랑은 하고 싶어",
+      "chats_raw": "4.8k",
+      "chats": 4800
+    },
+    {
+      "rank": 10,
+      "name": "출장산타 유리",
+      "chats_raw": "4.7k",
+      "chats": 4700
+    },
+    {
+      "rank": 11,
+      "name": "봉명자들",
+      "chats_raw": "4.6k",
+      "chats": 4600
+    },
+    {
+      "rank": 12,
+      "name": "모두가 잠든 밤에",
+      "chats_raw": "4.3k",
+      "chats": 4300
+    },
+    {
+      "rank": 13,
+      "name": "APEX (또라이 S급 센티넬팀)",
+      "chats_raw": "4.0k",
+      "chats": 4000
+    },
+    {
+      "rank": 14,
+      "name": "멘헤라도 사랑받고 싶었는데",
+      "chats_raw": "3.6k",
+      "chats": 3600
+    },
+    {
+      "rank": 15,
+      "name": "에론",
+      "chats_raw": "3.6k",
+      "chats": 3600
+    },
+    {
+      "rank": 16,
+      "name": "윤태빈",
+      "chats_raw": "3.4k",
+      "chats": 3400
+    },
+    {
+      "rank": 17,
+      "name": "빈센트",
+      "chats_raw": "3.3k",
+      "chats": 3300
+    },
+    {
+      "rank": 18,
+      "name": "이안준",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    },
+    {
+      "rank": 19,
+      "name": "한무진",
+      "chats_raw": "3.2k",
+      "chats": 3200
+    },
+    {
+      "rank": 20,
+      "name": "성찬우",
+      "chats_raw": "3.0k",
+      "chats": 3000
+    }
+  ]
+}
