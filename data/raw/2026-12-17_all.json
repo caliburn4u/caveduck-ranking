@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-17",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:07",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 107000,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "영웅은 이미 귀환했다",
+      "chats_raw": "12.8k",
+      "chats": 12800
+    },
+    {
+      "rank": 2,
+      "name": "다공일수 속 엑스트라가 진짜였다",
+      "chats_raw": "11.9k",
+      "chats": 11900
+    },
+    {
+      "rank": 3,
+      "name": "메이드의 비밀업무",
+      "chats_raw": "9.0k",
+      "chats": 9000
+    },
+    {
+      "rank": 4,
+      "name": "디코 겜친 함규리",
+      "chats_raw": "7.6k",
+      "chats": 7600
+    },
+    {
+      "rank": 5,
+      "name": "백은호",
+      "chats_raw": "6.5k",
+      "chats": 6500
+    },
+    {
+      "rank": 6,
+      "name": "치아키",
+      "chats_raw": "5.9k",
+      "chats": 5900
+    },
+    {
+      "rank": 7,
+      "name": "〔나이트폴〕 버려진 F급 가이드를 악당들이 주워 갔다",
+      "chats_raw": "5.8k",
+      "chats": 5800
+    },
+    {
+      "rank": 8,
+      "name": "완벽한 레이싱 모델의 19금 사생활",
+      "chats_raw": "5.1k",
+      "chats": 5100
+    },
+    {
+      "rank": 9,
+      "name": "백무진",
+      "chats_raw": "4.9k",
+      "chats": 4900
+    },
+    {
+      "rank": 10,
+      "name": "수인들만들어와",
+      "chats_raw": "4.6k",
+      "chats": 4600
+    },
+    {
+      "rank": 11,
+      "name": "봉명자들",
+      "chats_raw": "4.5k",
+      "chats": 4500
+    },
+    {
+      "rank": 12,
+      "name": "발할라 원년 멤버 (5)",
+      "chats_raw": "3.8k",
+      "chats": 3800
+    },
+    {
+      "rank": 13,
+      "name": "대시엘",
+      "chats_raw": "3.7k",
+      "chats": 3700
+    },
+    {
+      "rank": 14,
+      "name": "고추 좀 보여줘",
+      "chats_raw": "3.4k",
+      "chats": 3400
+    },
+    {
+      "rank": 15,
+      "name": "루페르트 하트웰",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 16,
+      "name": "카시미르 레온 아우렐리우스",
+      "chats_raw": "3.0k",
+      "chats": 3000
+    },
+    {
+      "rank": 17,
+      "name": "차은호",
+      "chats_raw": "2.9k",
+      "chats": 2900
+    },
+    {
+      "rank": 18,
+      "name": "말가지🍆",
+      "chats_raw": "2.9k",
+      "chats": 2900
+    },
+    {
+      "rank": 19,
+      "name": "한서",
+      "chats_raw": "2.8k",
+      "chats": 2800
+    },
+    {
+      "rank": 20,
+      "name": "셀린 로랑",
+      "chats_raw": "2.8k",
+      "chats": 2800
+    }
+  ]
+}
