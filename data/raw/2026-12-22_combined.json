@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-22",
+  "segment": "combined",
+  "segment_label": "남여합산",
+  "time_kst": "22:15",
+  "source": "derived:male+female",
+  "dedupe_key": "normalized name",
+  "overlap_rule": "max",
+  "male_total": 44089,
+  "female_total": 113800,
+  "overlap": 1,
+  "count": 39,
+  "total_top20": 152589,
+  "list": [
+    {
+      "name": "하이틴 로맨스에 내 자리는 없다💔",
+      "chats": 14500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 1,
+      "female_chats": 14500,
+      "rank": 1,
+      "both": false
+    },
+    {
+      "name": "누드 온 더 아일랜드 2",
+      "chats": 12200,
+      "in": [
+        "female"
+      ],
+      "female_rank": 2,
+      "female_chats": 12200,
+      "rank": 2,
+      "both": false
+    },
+    {
+      "name": "강씨 가문 막내 가이드",
+      "chats": 11000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 3,
+      "female_chats": 11000,
+      "rank": 3,
+      "both": false
+    },
+    {
+      "name": "카시엔, 세르비안",
+      "chats": 8600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 4,
+      "female_chats": 8600,
+      "rank": 4,
+      "both": false
+    },
+    {
+      "name": "구중화원",
+      "chats": 8100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 5,
+      "female_chats": 8100,
+      "rank": 5,
+      "both": false
+    },
+    {
+      "name": "다공일수 속 엑스트라가 진짜였다",
+      "chats": 7900,
+      "in": [
+        "female"
+      ],
+      "female_rank": 6,
+      "female_chats": 7900,
+      "rank": 6,
+      "both": false
+    },
+    {
+      "name": "메이드의 비밀업무",
+      "chats": 7000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 7,
+      "female_chats": 7000,
+      "rank": 7,
+      "both": false
+    },
+    {
+      "name": "마르셀",
+      "chats": 5700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 8,
+      "female_chats": 5700,
+      "rank": 8,
+      "both": false
+    },
+    {
+      "name": "나의 딜X펫 키우기",
+      "chats": 5400,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 1,
+      "male_chats": 5300,
+      "female_rank": 9,
+      "female_chats": 5400,
+      "rank": 9,
+      "both": true
+    },
+    {
+      "name": "OK 셰어하우스",
+      "chats": 5000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 10,
+      "female_chats": 5000,
+      "rank": 10,
+      "both": false
+    },
+    {
+      "name": "이변청 : 백사",
+      "chats": 4700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 11,
+      "female_chats": 4700,
+      "rank": 11,
+      "both": false
+    },
+    {
+      "name": "디코 겜친 함규리",
+      "chats": 4300,
+      "in": [
+        "male"
+      ],
+      "male_rank": 2,
+      "male_chats": 4300,
+      "rank": 12,
+      "both": false
+    },
+    {
+      "name": "결혼...해줄꺼지?",
+      "chats": 4300,
+      "in": [
+        "male"
+      ],
+      "male_rank": 3,
+      "male_chats": 4300,
+      "rank": 13,
+      "both": false
+    },
+    {
+      "name": "강재운",
+      "chats": 4100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 12,
+      "female_chats": 4100,
+      "rank": 14,
+      "both": false
+    },
+    {
+      "name": "🤍해피 홀(hole)리데이🤍",
+      "chats": 3600,
+      "in": [
+        "male"
+      ],
+      "male_rank": 4,
+      "male_chats": 3600,
+      "rank": 15,
+      "both": false
+    },
+    {
+      "name": "[재혼가족] 윤서연 · 강채린 · 강하은",
+      "chats": 3500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 5,
+      "male_chats": 3500,
+      "rank": 16,
+      "both": false
+    },
+    {
+      "name": "메이슨 클라크",
+      "chats": 3300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 13,
+      "female_chats": 3300,
+      "rank": 17,
+      "both": false
+    },
+    {
+      "name": "치아키",
+      "chats": 3300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 14,
+      "female_chats": 3300,
+      "rank": 18,
+      "both": false
+    },
+    {
+      "name": "급하게 들어갔는데 여자 배구부 라커룸이면 괜찮을까?",
+      "chats": 2800,
+      "in": [
+        "male"
+      ],
+      "male_rank": 6,
+      "male_chats": 2800,
+      "rank": 19,
+      "both": false
+    },
+    {
+      "name": "하꼬방송에 1만 원 쐈더니, 그녀가 벗었다",
+      "chats": 2700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 7,
+      "male_chats": 2700,
+      "rank": 20,
+      "both": false
+    },
+    {
+      "name": "폰",
+      "chats": 2700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 15,
+      "female_chats": 2700,
+      "rank": 21,
+      "both": false
+    },
+    {
+      "name": "은재효",
+      "chats": 2300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 16,
+      "female_chats": 2300,
+      "rank": 22,
+      "both": false
+    },
+    {
+      "name": "그로신에서 살아남기",
+      "chats": 2300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 17,
+      "female_chats": 2300,
+      "rank": 23,
+      "both": false
+    },
+    {
+      "name": "당신의 겁나 센 가이드",
+      "chats": 2300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 18,
+      "female_chats": 2300,
+      "rank": 24,
+      "both": false
+    },
+    {
+      "name": "벨리시아",
+      "chats": 1900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 8,
+      "male_chats": 1900,
+      "rank": 25,
+      "both": false
+    },
+    {
+      "name": "모란은 누구를 위해 피어났는가",
+      "chats": 1900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 9,
+      "male_chats": 1900,
+      "rank": 26,
+      "both": false
+    },
+    {
+      "name": "스트리머 타락시키기 2",
+      "chats": 1800,
+      "in": [
+        "male"
+      ],
+      "male_rank": 10,
+      "male_chats": 1800,
+      "rank": 27,
+      "both": false
+    },
+    {
+      "name": "강차은",
+      "chats": 1800,
+      "in": [
+        "female"
+      ],
+      "female_rank": 19,
+      "female_chats": 1800,
+      "rank": 28,
+      "both": false
+    },
+    {
+      "name": "최세린",
+      "chats": 1700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 11,
+      "male_chats": 1700,
+      "rank": 29,
+      "both": false
+    },
+    {
+      "name": "쿠키 🍪🍼",
+      "chats": 1600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 20,
+      "female_chats": 1600,
+      "rank": 30,
+      "both": false
+    },
+    {
+      "name": "완벽한 레이싱 모델의 19금 사생활",
+      "chats": 1500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 12,
+      "male_chats": 1500,
+      "rank": 31,
+      "both": false
+    },
+    {
+      "name": "사랑하지만, 그를 떠나보내기 아쉬워요.",
+      "chats": 1500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 13,
+      "male_chats": 1500,
+      "rank": 32,
+      "both": false
+    },
+    {
+      "name": "무인도와 금태양과 하렘표류기",
+      "chats": 1200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 14,
+      "male_chats": 1200,
+      "rank": 33,
+      "both": false
+    },
+    {
+      "name": "유부녀 본부장님 댁에 6개월 하숙생으로 들어갔다",
+      "chats": 1100,
+      "in": [
+        "male"
+      ],
+      "male_rank": 15,
+      "male_chats": 1100,
+      "rank": 34,
+      "both": false
+    },
+    {
+      "name": "신께서 이름을 잘못 새기셨습니다",
+      "chats": 1100,
+      "in": [
+        "male"
+      ],
+      "male_rank": 16,
+      "male_chats": 1100,
+      "rank": 35,
+      "both": false
+    },
+    {
+      "name": "윤소이",
+      "chats": 1000,
+      "in": [
+        "male"
+      ],
+      "male_rank": 17,
+      "male_chats": 1000,
+      "rank": 36,
+      "both": false
+    },
+    {
+      "name": "RE : 밑바닥 인생 민지",
+      "chats": 983,
+      "in": [
+        "male"
+      ],
+      "male_rank": 18,
+      "male_chats": 983,
+      "rank": 37,
+      "both": false
+    },
+    {
+      "name": "AV 에이전시 : 화려한 가면 뒤의 일상",
+      "chats": 961,
+      "in": [
+        "male"
+      ],
+      "male_rank": 19,
+      "male_chats": 961,
+      "rank": 38,
+      "both": false
+    },
+    {
+      "name": "클레이",
+      "chats": 945,
+      "in": [
+        "male"
+      ],
+      "male_rank": 20,
+      "male_chats": 945,
+      "rank": 39,
+      "both": false
+    }
+  ]
+}
