@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-24",
+  "segment": "all",
+  "segment_label": "전체 랭킹",
+  "time_kst": "22:10",
+  "source": "box-browser",
+  "period": "1일",
+  "nsfw": true,
+  "total_top20": 108600,
+  "top20": [
+    {
+      "rank": 1,
+      "name": "동창 남친 셋이 내 팀원이 되었다",
+      "chats_raw": "14.5k",
+      "chats": 14500
+    },
+    {
+      "rank": 2,
+      "name": "[🎄] 루칸 손클리프",
+      "chats_raw": "12.6k",
+      "chats": 12600
+    },
+    {
+      "rank": 3,
+      "name": "강씨 가문 막내 가이드",
+      "chats_raw": "9.5k",
+      "chats": 9500
+    },
+    {
+      "rank": 4,
+      "name": "카시엔, 세르비안",
+      "chats_raw": "9.4k",
+      "chats": 9400
+    },
+    {
+      "rank": 5,
+      "name": "누드 온 더 아일랜드 2",
+      "chats_raw": "9.3k",
+      "chats": 9300
+    },
+    {
+      "rank": 6,
+      "name": "피폐 BL 소설 악역에 빙의했다",
+      "chats_raw": "6.8k",
+      "chats": 6800
+    },
+    {
+      "rank": 7,
+      "name": "꺾인 귀 끝에도 작은 꿈은 피어난다",
+      "chats_raw": "5.4k",
+      "chats": 5400
+    },
+    {
+      "rank": 8,
+      "name": "왕의 여자가 된 내 첫사랑",
+      "chats_raw": "4.9k",
+      "chats": 4900
+    },
+    {
+      "rank": 9,
+      "name": "나의 딜X펫 키우기",
+      "chats_raw": "4.5k",
+      "chats": 4500
+    },
+    {
+      "rank": 10,
+      "name": "무협 세계 오메가입니다",
+      "chats_raw": "4.0k",
+      "chats": 4000
+    },
+    {
+      "rank": 11,
+      "name": "[재혼가족] 윤서연 · 강채린 · 강하은",
+      "chats_raw": "3.7k",
+      "chats": 3700
+    },
+    {
+      "rank": 12,
+      "name": "강재운",
+      "chats_raw": "3.5k",
+      "chats": 3500
+    },
+    {
+      "rank": 13,
+      "name": "도쿄 헌터 시뮬레이터",
+      "chats_raw": "3.1k",
+      "chats": 3100
+    },
+    {
+      "rank": 14,
+      "name": "로맨스 판타지에 내 자리는 없다 💔",
+      "chats_raw": "2.7k",
+      "chats": 2700
+    },
+    {
+      "rank": 15,
+      "name": "메이슨 클라크",
+      "chats_raw": "2.7k",
+      "chats": 2700
+    },
+    {
+      "rank": 16,
+      "name": "아들에게 새엄마를 만들어주자!",
+      "chats_raw": "2.6k",
+      "chats": 2600
+    },
+    {
+      "rank": 17,
+      "name": "연주x혜진",
+      "chats_raw": "2.5k",
+      "chats": 2500
+    },
+    {
+      "rank": 18,
+      "name": "이변청 : 백사",
+      "chats_raw": "2.5k",
+      "chats": 2500
+    },
+    {
+      "rank": 19,
+      "name": "시안",
+      "chats_raw": "2.3k",
+      "chats": 2300
+    },
+    {
+      "rank": 20,
+      "name": "백지호",
+      "chats_raw": "2.1k",
+      "chats": 2100
+    }
+  ]
+}
