@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-24",
+  "segment": "combined",
+  "segment_label": "남여합산",
+  "time_kst": "22:11",
+  "source": "derived:male+female",
+  "dedupe_key": "normalized name",
+  "overlap_rule": "max",
+  "male_total": 43423,
+  "female_total": 98000,
+  "overlap": 3,
+  "count": 37,
+  "total_top20": 132423,
+  "list": [
+    {
+      "name": "동창 남친 셋이 내 팀원이 되었다",
+      "chats": 14500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 1,
+      "female_chats": 14500,
+      "rank": 1,
+      "both": false
+    },
+    {
+      "name": "[🎄] 루칸 손클리프",
+      "chats": 12600,
+      "in": [
+        "female"
+      ],
+      "female_rank": 2,
+      "female_chats": 12600,
+      "rank": 2,
+      "both": false
+    },
+    {
+      "name": "강씨 가문 막내 가이드",
+      "chats": 9500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 3,
+      "female_chats": 9500,
+      "rank": 3,
+      "both": false
+    },
+    {
+      "name": "카시엔, 세르비안",
+      "chats": 9400,
+      "in": [
+        "female"
+      ],
+      "female_rank": 4,
+      "female_chats": 9400,
+      "rank": 4,
+      "both": false
+    },
+    {
+      "name": "누드 온 더 아일랜드 2",
+      "chats": 9300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 5,
+      "female_chats": 9300,
+      "rank": 5,
+      "both": false
+    },
+    {
+      "name": "피폐 BL 소설 악역에 빙의했다",
+      "chats": 6800,
+      "in": [
+        "female"
+      ],
+      "female_rank": 6,
+      "female_chats": 6800,
+      "rank": 6,
+      "both": false
+    },
+    {
+      "name": "꺾인 귀 끝에도 작은 꿈은 피어난다",
+      "chats": 5400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 1,
+      "male_chats": 5400,
+      "rank": 7,
+      "both": false
+    },
+    {
+      "name": "왕의 여자가 된 내 첫사랑",
+      "chats": 4900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 2,
+      "male_chats": 4900,
+      "rank": 8,
+      "both": false
+    },
+    {
+      "name": "나의 딜X펫 키우기",
+      "chats": 4500,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 3,
+      "male_chats": 4500,
+      "female_rank": 7,
+      "female_chats": 4500,
+      "rank": 9,
+      "both": true
+    },
+    {
+      "name": "무협 세계 오메가입니다",
+      "chats": 4000,
+      "in": [
+        "female"
+      ],
+      "female_rank": 8,
+      "female_chats": 4000,
+      "rank": 10,
+      "both": false
+    },
+    {
+      "name": "[재혼가족] 윤서연 · 강채린 · 강하은",
+      "chats": 3700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 4,
+      "male_chats": 3700,
+      "rank": 11,
+      "both": false
+    },
+    {
+      "name": "강재운",
+      "chats": 3500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 9,
+      "female_chats": 3500,
+      "rank": 12,
+      "both": false
+    },
+    {
+      "name": "도쿄 헌터 시뮬레이터",
+      "chats": 3100,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 5,
+      "male_chats": 3100,
+      "female_rank": 10,
+      "female_chats": 3100,
+      "rank": 13,
+      "both": true
+    },
+    {
+      "name": "로맨스 판타지에 내 자리는 없다 💔",
+      "chats": 2700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 11,
+      "female_chats": 2700,
+      "rank": 14,
+      "both": false
+    },
+    {
+      "name": "메이슨 클라크",
+      "chats": 2700,
+      "in": [
+        "female"
+      ],
+      "female_rank": 12,
+      "female_chats": 2700,
+      "rank": 15,
+      "both": false
+    },
+    {
+      "name": "아들에게 새엄마를 만들어주자!",
+      "chats": 2600,
+      "in": [
+        "male"
+      ],
+      "male_rank": 6,
+      "male_chats": 2600,
+      "rank": 16,
+      "both": false
+    },
+    {
+      "name": "연주x혜진",
+      "chats": 2500,
+      "in": [
+        "male"
+      ],
+      "male_rank": 7,
+      "male_chats": 2500,
+      "rank": 17,
+      "both": false
+    },
+    {
+      "name": "이변청 : 백사",
+      "chats": 2500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 13,
+      "female_chats": 2500,
+      "rank": 18,
+      "both": false
+    },
+    {
+      "name": "시안",
+      "chats": 2300,
+      "in": [
+        "female"
+      ],
+      "female_rank": 14,
+      "female_chats": 2300,
+      "rank": 19,
+      "both": false
+    },
+    {
+      "name": "백지호",
+      "chats": 2100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 15,
+      "female_chats": 2100,
+      "rank": 20,
+      "both": false
+    },
+    {
+      "name": "그날, 크리스마스",
+      "chats": 2100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 16,
+      "female_chats": 2100,
+      "rank": 21,
+      "both": false
+    },
+    {
+      "name": "장천두",
+      "chats": 2100,
+      "in": [
+        "female"
+      ],
+      "female_rank": 17,
+      "female_chats": 2100,
+      "rank": 22,
+      "both": false
+    },
+    {
+      "name": "급하게 들어갔는데 여자 배구부 라커룸이면 괜찮을까?",
+      "chats": 2000,
+      "in": [
+        "male"
+      ],
+      "male_rank": 8,
+      "male_chats": 2000,
+      "rank": 23,
+      "both": false
+    },
+    {
+      "name": "결혼...해줄꺼지?",
+      "chats": 1900,
+      "in": [
+        "male"
+      ],
+      "male_rank": 9,
+      "male_chats": 1900,
+      "rank": 24,
+      "both": false
+    },
+    {
+      "name": "마조히스트 전용 래빗 카지노에 오신 것을 환영합니다❤︎",
+      "chats": 1700,
+      "in": [
+        "male"
+      ],
+      "male_rank": 10,
+      "male_chats": 1700,
+      "rank": 25,
+      "both": false
+    },
+    {
+      "name": "당신의 겁나 센 가이드",
+      "chats": 1500,
+      "in": [
+        "female"
+      ],
+      "female_rank": 18,
+      "female_chats": 1500,
+      "rank": 26,
+      "both": false
+    },
+    {
+      "name": "최세린",
+      "chats": 1400,
+      "in": [
+        "male"
+      ],
+      "male_rank": 11,
+      "male_chats": 1400,
+      "rank": 27,
+      "both": false
+    },
+    {
+      "name": "본격 GV 대뷔. 히어로 비니보이",
+      "chats": 1400,
+      "in": [
+        "male",
+        "female"
+      ],
+      "male_rank": 12,
+      "male_chats": 1400,
+      "female_rank": 20,
+      "female_chats": 1400,
+      "rank": 28,
+      "both": true
+    },
+    {
+      "name": "폰",
+      "chats": 1400,
+      "in": [
+        "female"
+      ],
+      "female_rank": 19,
+      "female_chats": 1400,
+      "rank": 29,
+      "both": false
+    },
+    {
+      "name": "벨리시아",
+      "chats": 1300,
+      "in": [
+        "male"
+      ],
+      "male_rank": 13,
+      "male_chats": 1300,
+      "rank": 30,
+      "both": false
+    },
+    {
+      "name": "옆집 자매 | 임지연 & 임지은",
+      "chats": 1200,
+      "in": [
+        "male"
+      ],
+      "male_rank": 14,
+      "male_chats": 1200,
+      "rank": 31,
+      "both": false
+    },
+    {
+      "name": "서큐버스의 부름",
+      "chats": 1100,
+      "in": [
+        "male"
+      ],
+      "male_rank": 15,
+      "male_chats": 1100,
+      "rank": 32,
+      "both": false
+    },
+    {
+      "name": "극도로 음란한 적 닌자의 패배 마조 타락 심문❤︎",
+      "chats": 1000,
+      "in": [
+        "male"
+      ],
+      "male_rank": 16,
+      "male_chats": 1000,
+      "rank": 33,
+      "both": false
+    },
+    {
+      "name": "호시미야 리리아",
+      "chats": 1000,
+      "in": [
+        "male"
+      ],
+      "male_rank": 17,
+      "male_chats": 1000,
+      "rank": 34,
+      "both": false
+    },
+    {
+      "name": "NTL 타로",
+      "chats": 1000,
+      "in": [
+        "male"
+      ],
+      "male_rank": 18,
+      "male_chats": 1000,
+      "rank": 35,
+      "both": false
+    },
+    {
+      "name": "하꼬방송에 1만 원 쐈더니, 그녀가 벗었다",
+      "chats": 865,
+      "in": [
+        "male"
+      ],
+      "male_rank": 19,
+      "male_chats": 865,
+      "rank": 36,
+      "both": false
+    },
+    {
+      "name": "문이도",
+      "chats": 858,
+      "in": [
+        "male"
+      ],
+      "male_rank": 20,
+      "male_chats": 858,
+      "rank": 37,
+      "both": false
+    }
+  ]
+}
