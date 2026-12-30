@@ -868,5 +868,15 @@
     "total_top20": 115900,
     "top1": 23500,
     "top10": 4700
+  },
+  {
+    "date": "2026-12-30",
+    "weekday": "수",
+    "time_kst": "22:14",
+    "time_source": "collected",
+    "source": "box-browser",
+    "total_top20": 98000,
+    "top1": 21000,
+    "top10": 3600
   }
 ]
