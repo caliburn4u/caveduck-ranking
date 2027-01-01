@@ -888,5 +888,15 @@
     "total_top20": 86300,
     "top1": 18100,
     "top10": 3200
+  },
+  {
+    "date": "2027-01-01",
+    "weekday": "금",
+    "time_kst": "22:08",
+    "time_source": "collected",
+    "source": "box-browser",
+    "total_top20": 100300,
+    "top1": 16400,
+    "top10": 3500
   }
 ]
